@@ -26,7 +26,7 @@ Open the zip file and extract the files to your preferred location.
 
 Then you can run the app directly in the terminal.
 
-```
+```bash
 ./dungeon-revealer-linux
 ```
 
@@ -41,7 +41,7 @@ We provide docker images for x64, x86, and arm architectures.
 An up to date version of docker is required to make sure the correct image architecture is pulled for your host machine.
 To create an instance, run the following:
 
-```
+```bash
 docker pull dungeonrevealer/dungeon-revealer:latest
 docker run -e DM_PASSWORD=<password> -e PC_PASSWORD=<password> -p <PORT>:3000 -v <DATA_DIR>:/usr/src/app/data -d dungeonrevealer/dungeon-revealer:latest
 ```
@@ -51,3 +51,20 @@ docker run -e DM_PASSWORD=<password> -e PC_PASSWORD=<password> -p <PORT>:3000 -v
 - `<DATA_DIR>` is the directory on the host filesystem in which you want to store the maps and settings. `<DATA_DIR>` **must be an absolute path.** One way to achieve this in linux is to navigate to the directory you want in the terminal and then use `$PWD/data` as `<DATA_DIR>`.
 
 In your browser, go to `<YOUR_IPADDRESS>:<PORT>/dm`. If your players are on the local network, have them go to `<YOUR_IPADDRESS>:<PORT>`.
+
+Below is an example docker-compose.yml file.
+
+```YAML
+version: '3'
+services:
+  dungeon-revealer:
+    image: dungeonrevealer/dungeon-revealer:latest
+    container_name: dungeon-revealer
+    environment:
+      - DM_PASSWORD=<password>
+      - PC_PASSWORD=<password>
+    volumes:
+      - <DATA_DIR>:/usr/src/app/data
+    ports:
+      - <PORT>:3000
+```
