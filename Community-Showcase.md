@@ -1,4 +1,4 @@
-Here is a showcase of the interesting ways members of our community are using dungeon-revealer. If you want us to feature your own project using dungeon-revealer, please contact us!
+Here is a showcase of the interesting ways members of our community are using dungeon-revealer. If you want us to feature your project using dungeon-revealer, please contact us!
 
 ## Tabletop TV
 [hinjodragonfly](https://github.com/hinjodragonfly) has created a case fora television that sits on the tabletop. There is a [Raspberry Pi](https://www.raspberrypi.org/) in the case running dungeon-revealer. The DM page is accessed with a tablet. 
