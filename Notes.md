@@ -1,4 +1,4 @@
-Notes are documents that the user can put in dungeon-revealer. Click the `Notes` button on the bottom to view the notes library. You can view existing notes or create new ones from the library. 
+Notes are documents that the user can put in dungeon-revealer. Click the `Notes` button at the bottom to view the notes library. You can view existing notes or create new ones from the library. 
 
 ## Creating Notes
 
@@ -6,7 +6,7 @@ Click the `Create New Note` button in the notes library to make a new note.
 
 ![note-library](https://user-images.githubusercontent.com/9096667/87478741-e51d9c00-c5ef-11ea-867f-348e195b71d6.png)
 
- Notes are written in the popular [markdown syntax](https://guides.github.com/features/mastering-markdown/). There are buttons that input the syntax for common tasks: **bold**, *italics*, lists, images, and links. You can set the permissions of the note to admin, which is only visible to the DM, or public, which is visible to everyone.
+ Notes are written in the popular [markdown syntax](https://guides.github.com/features/mastering-markdown/). There are buttons that input the syntax for common tasks: **bold**, *italics*, lists, images, and links. You can also set the permissions of the note to admin, which is only visible to the DM, or public, which is visible to everyone.
 
 Notes can be used in many ways. You can save creature/player stats, room descriptions, or even system rules so you can quickly reference them. 
 
