@@ -6,4 +6,5 @@
 ### [Tokens](https://github.com/maxb2/dungeon-revealer/wiki/Tokens)
 ### [Notes](https://github.com/maxb2/dungeon-revealer/wiki/Notes)
 ### [Dice Macros](https://github.com/maxb2/dungeon-revealer/wiki/Dice-Macros)
-## [Community Showcase](https://github.com/maxb2/dungeon-revealer/wiki/Community-Showcase)
+## Other
+### [Community Showcase](https://github.com/maxb2/dungeon-revealer/wiki/Community-Showcase)
